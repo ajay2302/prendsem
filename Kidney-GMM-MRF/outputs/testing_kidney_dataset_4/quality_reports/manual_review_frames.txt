@@ -1,0 +1,20 @@
+Frames requiring manual review (18 / 100):
+========================================================================
+frame011.png    | reasons=empty_prediction;low_fg_probability | area=0.00% | prob_mean=0.0210 | prob_max=0.9969
+frame018.png    | reasons=suspiciously_small | area=1.32% | prob_mean=0.0531 | prob_max=0.9978
+frame027.png    | reasons=suspiciously_small | area=1.44% | prob_mean=0.0699 | prob_max=0.9970
+frame028.png    | reasons=suspiciously_small | area=0.77% | prob_mean=0.0483 | prob_max=0.9988
+frame029.png    | reasons=empty_prediction;low_fg_probability | area=0.00% | prob_mean=0.0258 | prob_max=0.9979
+frame035.png    | reasons=suspiciously_small;low_fg_probability | area=0.79% | prob_mean=0.0379 | prob_max=0.9971
+frame037.png    | reasons=empty_prediction;low_fg_probability | area=0.00% | prob_mean=0.0318 | prob_max=0.9988
+frame064.png    | reasons=suspiciously_small | area=1.19% | prob_mean=0.0550 | prob_max=0.9994
+frame065.png    | reasons=empty_prediction;low_fg_probability | area=0.00% | prob_mean=0.0292 | prob_max=0.9983
+frame077.png    | reasons=suspiciously_small | area=1.03% | prob_mean=0.0497 | prob_max=0.9989
+frame079.png    | reasons=empty_prediction;low_fg_probability | area=0.00% | prob_mean=0.0059 | prob_max=0.9777
+frame080.png    | reasons=empty_prediction;low_fg_probability | area=0.00% | prob_mean=0.0059 | prob_max=0.9678
+frame081.png    | reasons=empty_prediction;low_fg_probability | area=0.00% | prob_mean=0.0023 | prob_max=0.9358
+frame082.png    | reasons=empty_prediction;low_fg_probability | area=0.00% | prob_mean=0.0169 | prob_max=0.9988
+frame083.png    | reasons=empty_prediction;low_fg_probability | area=0.00% | prob_mean=0.0145 | prob_max=0.9886
+frame084.png    | reasons=empty_prediction;low_fg_probability | area=0.00% | prob_mean=0.0223 | prob_max=0.9932
+frame085.png    | reasons=empty_prediction;low_fg_probability | area=0.00% | prob_mean=0.0300 | prob_max=0.9983
+frame086.png    | reasons=empty_prediction;low_fg_probability | area=0.00% | prob_mean=0.0108 | prob_max=0.9945

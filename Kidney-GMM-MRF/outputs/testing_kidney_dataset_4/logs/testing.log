@@ -1,0 +1,19 @@
+Testing started: 2026-11-28 23:06:23
+[1/4] Loaded frozen model: C:\Users\AJAY\Desktop\SEM-5\PROBLEMISTIC-REASONING\project\Kidney-GMM-MRF\saved_model\gmm_model.pkl
+      Feature mode=sym_rad_8d, n_features=8, FG_comps=4, BG_comps=8, thr=0.5, MRF_beta=1.5, MRF_sweeps=8
+[2/4] Discovered 100 frames in kidney_dataset_4/left_frames
+[3/4] Running frame-by-frame GMM + MRF inference ...
+  [ 20/100]  mean_area=7.8%  mean_partial_F1=0.0185  review_flagged=2
+  [ 40/100]  mean_area=6.8%  mean_partial_F1=0.0187  review_flagged=7
+  [ 60/100]  mean_area=8.1%  mean_partial_F1=0.0210  review_flagged=7
+  [ 80/100]  mean_area=7.9%  mean_partial_F1=0.0174  review_flagged=11
+  [100/100]  mean_area=7.4%  mean_partial_F1=0.0228  review_flagged=18
+
+[4/4] Generating quality reports, contact sheets & Old-vs-Corrected comparison ...
+
+  Summary JSON  -> C:\Users\AJAY\Desktop\SEM-5\PROBLEMISTIC-REASONING\project\Kidney-GMM-MRF\outputs\testing_kidney_dataset_4\testing_summary.json
+  Contact sheet -> C:\Users\AJAY\Desktop\SEM-5\PROBLEMISTIC-REASONING\project\Kidney-GMM-MRF\outputs\testing_kidney_dataset_4\quality_reports\contact_sheet_all_frames.png
+  Total time    : 88.6s
+====================================================================
+  DATASET 4 TESTING COMPLETE
+====================================================================
